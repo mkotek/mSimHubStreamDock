@@ -1,0 +1,10 @@
+{
+  "Name": "mSimHub Control",
+  "Description": "Dwukierunkowa integracja Stream Dock 293V3E z SimHub (Motion, wiatraki, LED, Dash, telemetria)",
+  "Category": "mSimHub",
+  "com.ukotka.simhub.action1": {
+    "Name": "mSimHub Action",
+    "Tooltip": "Sterowanie SimHub (akcje, przytrzymanie, property, HTTP API, pokrętło, telemetria)"
+  },
+  "Localization": {}
+}

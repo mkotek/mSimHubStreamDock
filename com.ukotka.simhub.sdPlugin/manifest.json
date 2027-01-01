@@ -1,0 +1,50 @@
+{
+  "Actions": [
+    {
+      "Icon": "static/CH.png",
+      "Name": "mSimHub Action",
+      "States": [
+        {
+          "FontSize": "11",
+          "TitleAlignment": "bottom",
+          "Image": "static/default.jpg",
+          "TitleColor": "#ffffff"
+        },
+        {
+          "FontSize": "11",
+          "TitleAlignment": "bottom",
+          "Image": "static/default.jpg",
+          "TitleColor": "#00ff88"
+        }
+      ],
+      "Controllers": [
+        "Keypad",
+        "Information",
+        "Knob"
+      ],
+      "UserTitleEnabled": true,
+      "SupportedInMultiActions": true,
+      "Tooltip": "Sterowanie SimHub (Motion, ShakeIt, LED) z odczytem stanu",
+      "UUID": "com.ukotka.simhub.action1",
+      "PropertyInspectorPath": "propertyInspector/action1/index.html"
+    }
+  ],
+  "SDKVersion": 3,
+  "Author": "Michal Kotnowski",
+  "Name": "mSimHub Control",
+  "Icon": "static/CH.png",
+  "CodePath": "plugin/app.exe",
+  "Description": "Dwukierunkowa integracja Stream Dock 293V3E z SimHub (Motion, wiatraki, LED, Dash, telemetria)",
+  "Category": "mSimHub",
+  "CategoryIcon": "static/CH.png",
+  "Version": "1.0.0",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "2.9"
+  }
+}

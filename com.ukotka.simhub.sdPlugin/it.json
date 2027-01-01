@@ -1,0 +1,10 @@
+{
+  "Name": "mSimHub Control",
+  "Description": "Two-way Stream Dock 293V3E integration with SimHub (Motion, ShakeIt Wind, RGB LED, Dash, telemetry)",
+  "Category": "mSimHub",
+  "com.ukotka.simhub.action1": {
+    "Name": "mSimHub Action",
+    "Tooltip": "SimHub control (inputs, hold, properties, HTTP API, dial, telemetry)"
+  },
+  "Localization": {}
+}
