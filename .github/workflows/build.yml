@@ -23,6 +23,7 @@ jobs:
         working-directory: com.ukotka.simhub.sdPlugin/plugin
         run: |
           npm ci
+          npm install -g @vercel/ncc postject
           npm run build
 
       - name: Package .sdPlugin zip
